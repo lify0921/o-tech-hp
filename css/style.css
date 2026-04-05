@@ -258,7 +258,7 @@ ul {
 /* スクロールインジケーター */
 .hero__scroll {
   position: absolute;
-  bottom: 140px;
+  bottom: 40px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 3;
