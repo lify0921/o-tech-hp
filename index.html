@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 変更: サイトタイトル -->
+  <title>O-Tech | あなたのビジネスパートナー</title>
+
+  <!-- 変更: サイト説明文 -->
+  <meta name="description" content="O-Techは確かな技術と丁寧な対応でお客様のニーズにお応えします。まずはお気軽にご相談ください。">
+
+  <!-- 変更: canonical URL（独自ドメイン設定後に変更） -->
+  <link rel="canonical" href="https://example.com/">
+
+  <!-- OGP -->
+  <meta property="og:type" content="website">
+  <!-- 変更: OGPタイトル -->
+  <meta property="og:title" content="O-Tech | あなたのビジネスパートナー">
+  <!-- 変更: OGP説明文 -->
+  <meta property="og:description" content="O-Techは確かな技術と丁寧な対応でお客様のニーズにお応えします。">
+  <!-- 変更: OGP URL -->
+  <meta property="og:url" content="https://example.com/">
+  <!-- 変更: OGP画像（images/og-image.jpg を配置後に変更） -->
+  <meta property="og:image" content="https://example.com/images/og-image.jpg">
+  <meta property="og:locale" content="ja_JP">
+
+  <!-- Favicon（仮SVG） -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>O</text></svg>">
+
+  <!-- Google Fonts: Noto Sans JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Google Analytics / Search Console のコードはここに追加 -->
+
+  <!-- JSON-LD: LocalBusiness 構造化データ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "O-Tech",
+    "description": "確かな技術と丁寧な対応でお客様のニーズにお応えします。",
+    "url": "https://example.com/",
+    "telephone": "+81-00-0000-0000",
+    "email": "info@example.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "東京都",
+      "addressRegion": "東京都",
+      "addressCountry": "JP"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ========== ヘッダー ========== -->
+  <header class="header" id="top">
+    <div class="header__inner">
+      <!-- 変更: ロゴ（画像ロゴに差し替える場合は <img src="images/logo.png" alt="O-Tech"> に変更） -->
+      <a href="#top" class="header__logo">O-Tech</a>
+      <button class="header__menu-btn" aria-label="メニュー" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="header__nav" id="nav">
+        <ul>
+          <li><a href="#services">事業内容</a></li>
+          <li><a href="#features">選ばれる理由</a></li>
+          <li><a href="#works">施工事例</a></li>
+          <li><a href="#area">対応エリア</a></li>
+          <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== ヒーロー ========== -->
+  <section class="hero" id="hero">
+    <!-- 背景の巨大タイポグラフィ -->
+    <div class="hero__bg-text" aria-hidden="true">
+      <span class="hero__bg-text-line">O-TECH</span>
+      <span class="hero__bg-text-line hero__bg-text-line--outline">O-TECH</span>
+    </div>
+    <div class="hero__content">
+      <!-- 変更: キャッチコピー -->
+      <h1 class="hero__title">確かな技術で、<br>あなたのビジネスを支えます</h1>
+      <!-- 変更: サブコピー -->
+      <p class="hero__subtitle">お客様一人ひとりに寄り添った丁寧なサービスを提供します</p>
+      <a href="#contact" class="btn btn--primary btn--large">お問い合わせはこちら</a>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== 事業内容 ========== -->
+  <section class="section" id="services">
+    <div class="section__inner">
+      <h2 class="section__title fade-in">事業内容</h2>
+      <p class="section__subtitle fade-in">Services</p>
+      <div class="cards">
+        <!-- 変更: サービス1 -->
+        <div class="card fade-in">
+          <div class="card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3 class="card__title">サービス名1</h3>
+          <p class="card__text">ここにサービスの説明文が入ります。お客様のニーズに合わせた最適なソリューションを提供します。</p>
+        </div>
+        <!-- 変更: サービス2 -->
+        <div class="card fade-in">
+          <div class="card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <h3 class="card__title">サービス名2</h3>
+          <p class="card__text">ここにサービスの説明文が入ります。豊富な経験と実績に基づいた確かな品質をお約束します。</p>
+        </div>
+        <!-- 変更: サービス3 -->
+        <div class="card fade-in">
+          <div class="card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="card__title">サービス名3</h3>
+          <p class="card__text">ここにサービスの説明文が入ります。安心と信頼のサポート体制で、末永くお付き合いいたします。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 選ばれる理由 ========== -->
+  <section class="section section--alt" id="features">
+    <div class="section__inner">
+      <h2 class="section__title fade-in">選ばれる理由</h2>
+      <p class="section__subtitle fade-in">Why Choose Us</p>
+      <div class="features">
+        <!-- 変更: 強み1 -->
+        <div class="feature fade-in">
+          <div class="feature__number">01</div>
+          <h3 class="feature__title">豊富な経験と実績</h3>
+          <p class="feature__text">これまでの豊富な経験を活かし、あらゆるご要望にお応えします。確かな技術力でお客様の期待を超えるサービスを提供します。</p>
+        </div>
+        <!-- 変更: 強み2 -->
+        <div class="feature fade-in">
+          <div class="feature__number">02</div>
+          <h3 class="feature__title">迅速・丁寧な対応</h3>
+          <p class="feature__text">お問い合わせから完了まで、スピーディーかつ丁寧に対応いたします。お客様のお時間を大切にします。</p>
+        </div>
+        <!-- 変更: 強み3 -->
+        <div class="feature fade-in">
+          <div class="feature__number">03</div>
+          <h3 class="feature__title">安心のアフターサポート</h3>
+          <p class="feature__text">サービス提供後も万全のサポート体制を整えています。お気軽にご相談ください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 施工事例 ========== -->
+  <section class="section" id="works">
+    <div class="section__inner">
+      <h2 class="section__title fade-in">施工事例</h2>
+      <p class="section__subtitle fade-in">Works</p>
+      <div class="works">
+        <!-- 変更: 施工事例1（images/work-01.jpg を配置して差し替え） -->
+        <div class="work fade-in">
+          <div class="work__image" style="background-color: var(--color-bg-alt);">
+            <span class="work__placeholder">写真準備中</span>
+          </div>
+          <p class="work__caption">施工事例1のタイトル</p>
+        </div>
+        <!-- 変更: 施工事例2（images/work-02.jpg を配置して差し替え） -->
+        <div class="work fade-in">
+          <div class="work__image" style="background-color: var(--color-bg-alt);">
+            <span class="work__placeholder">写真準備中</span>
+          </div>
+          <p class="work__caption">施工事例2のタイトル</p>
+        </div>
+        <!-- 変更: 施工事例3（images/work-03.jpg を配置して差し替え） -->
+        <div class="work fade-in">
+          <div class="work__image" style="background-color: var(--color-bg-alt);">
+            <span class="work__placeholder">写真準備中</span>
+          </div>
+          <p class="work__caption">施工事例3のタイトル</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 対応エリア ========== -->
+  <section class="section" id="area">
+    <div class="section__inner">
+      <h2 class="section__title fade-in">対応エリア</h2>
+      <p class="section__subtitle fade-in">Area</p>
+      <div class="area fade-in">
+        <!-- 変更: 対応エリア -->
+        <p class="area__text">東京都 / 神奈川県 / 埼玉県 / 千葉県<br>その他エリアもご相談ください</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== お問い合わせ ========== -->
+  <section class="section section--alt section--contact" id="contact">
+    <div class="section__inner">
+      <h2 class="section__title fade-in">お問い合わせ</h2>
+      <p class="section__subtitle fade-in">Contact</p>
+      <div class="contact fade-in">
+        <p class="contact__lead">まずはお気軽にご連絡ください</p>
+        <div class="contact__methods">
+          <!-- 変更: 電話番号 -->
+          <a href="tel:000-0000-0000" class="contact__method">
+            <span class="contact__method-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <span class="contact__method-label">お電話でのお問い合わせ</span>
+            <span class="contact__method-value">000-0000-0000</span>
+          </a>
+          <!-- 変更: メールアドレス -->
+          <a href="mailto:info@example.com" class="contact__method">
+            <span class="contact__method-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
+            <span class="contact__method-label">メールでのお問い合わせ</span>
+            <span class="contact__method-value">info@example.com</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== フッター ========== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <!-- 変更: 屋号 -->
+      <p class="footer__logo">O-Tech</p>
+      <!-- 変更: 住所 -->
+      <p class="footer__address">〒000-0000 東京都○○区○○ 0-0-0</p>
+      <p class="footer__copyright">&copy; 2026 O-Tech. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
